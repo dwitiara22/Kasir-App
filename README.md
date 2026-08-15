@@ -270,104 +270,78 @@ cd NAMA-REPOSITORY
 Ganti NAMA-REPOSITORY dengan nama repository GitHub KOPMART kamu.
 
 2. Install Dependency PHP
-composer install
+    composer install
 3. Install Dependency JavaScript
-npm install
+    npm install
 4. Konfigurasi Environment
-
-Salin file .env.example menjadi .env.
-
-cp .env.example .env
-
-Untuk Windows, file .env.example juga dapat disalin secara manual dan diberi nama:
-
-.env
+    Salin file .env.example menjadi .env.
+    cp .env.example .env
+    Untuk Windows, file .env.example juga dapat disalin secara manual dan diberi nama:
+    .env
 5. Generate Application Key
-php artisan key:generate
+    php artisan key:generate
 6. Konfigurasi Database
-
-Buat database MySQL, kemudian sesuaikan konfigurasi pada file .env.
-
-Contoh:
-
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=kopmart
-DB_USERNAME=root
-DB_PASSWORD=
-
-Sesuaikan nama database, username, dan password dengan konfigurasi lokal.
-
+    Buat database MySQL, kemudian sesuaikan konfigurasi pada file .env.
+    Contoh:
+    DB_CONNECTION=mysql
+    DB_HOST=127.0.0.1
+    DB_PORT=3306
+    DB_DATABASE=kopmart
+    DB_USERNAME=root
+    DB_PASSWORD=
+    Sesuaikan nama database, username, dan password dengan konfigurasi lokal.
 7. Jalankan Migration
-php artisan migrate
-
-Jika project menggunakan database seeder:
-
-php artisan db:seed
-
-atau:
-
-php artisan migrate --seed
+    php artisan migrate
+    Jika project menggunakan database seeder:
+    php artisan db:seed
+    atau:
+    php artisan migrate --seed
 8. Jalankan Laravel
-php artisan serve
-
-Aplikasi dapat diakses melalui:
-
-http://127.0.0.1:8000
+    php artisan serve
+    Aplikasi dapat diakses melalui:
+    http://127.0.0.1:8000
 9. Jalankan Vite
-
-Pada terminal lain:
-
-npm run dev
+    Pada terminal lain:
+    npm run dev
 🔐 Environment & Security
-
-File .env tidak disertakan dalam repository karena dapat berisi informasi konfigurasi yang bersifat sensitif.
-
-Repository hanya menyediakan:
-
-.env.example
-
-sebagai template konfigurasi.
-
-Pastikan file .env tetap tercantum dalam .gitignore.
+    File .env tidak disertakan dalam repository karena dapat berisi informasi konfigurasi yang bersifat sensitif.
+    Repository hanya menyediakan:
+    .env.example
+    sebagai template konfigurasi.
+    Pastikan file .env tetap tercantum dalam .gitignore.
 
 📊 Modul Sistem
-Modul	Keterangan
-Dashboard	Monitoring kondisi dan aktivitas koperasi
-Kasir / POS	Proses transaksi penjualan
-Transaksi Baru	Pencatatan transaksi
-Riwayat Penjualan	Monitoring transaksi sebelumnya
-Data Anggota	Pengelolaan anggota koperasi
-Inventaris Produk	Pengelolaan produk dan stok
-Kategori Produk	Pengelompokan produk
-Laporan Kasbon	Monitoring piutang anggota
-Manajemen User	Pengelolaan pengguna sistem
-Laporan Rekap	Rekap aktivitas koperasi
+    Modul	Keterangan
+    Dashboard	Monitoring kondisi dan aktivitas koperasi
+    Kasir / POS	Proses transaksi penjualan
+    Transaksi Baru	Pencatatan transaksi
+    Riwayat Penjualan	Monitoring transaksi sebelumnya
+    Data Anggota	Pengelolaan anggota koperasi
+    Inventaris Produk	Pengelolaan produk dan stok
+    Kategori Produk	Pengelompokan produk
+    Laporan Kasbon	Monitoring piutang anggota
+    Manajemen User	Pengelolaan pengguna sistem
+    Laporan Rekap	Rekap aktivitas koperasi
+
 🎯 Tujuan Project
-
-KOPMART System dikembangkan untuk membantu proses digitalisasi operasional koperasi dengan menyediakan sistem terintegrasi untuk:
-
-Mengurangi pencatatan transaksi secara manual
-Mempermudah pengelolaan data produk
-Membantu monitoring stok
-Mempermudah pengelolaan data anggota
-Membantu monitoring kasbon
-Mempermudah proses pencatatan transaksi
-Menyediakan informasi dan laporan operasional secara terstruktur
+    KOPMART System dikembangkan untuk membantu proses digitalisasi operasional koperasi dengan menyediakan sistem terintegrasi untuk:
+    Mengurangi pencatatan transaksi secara manual
+    Mempermudah pengelolaan data produk
+    Membantu monitoring stok
+    Mempermudah pengelolaan data anggota
+    Membantu monitoring kasbon
+    Mempermudah proses pencatatan transaksi
+    Menyediakan informasi dan laporan operasional secara terstruktur
 📌 Project Status
-
-Completed / Portfolio Project
-
-Project ini merupakan aplikasi manajemen koperasi berbasis web yang mencakup modul transaksi, inventaris, anggota, kasbon, manajemen pengguna, dashboard, dan laporan.
+    Completed / Portfolio Project
+    Project ini merupakan aplikasi manajemen koperasi berbasis web yang mencakup modul transaksi, inventaris, anggota, kasbon, manajemen pengguna, dashboard, dan laporan.
 
 👩‍💻 Developer
-Muhammad Fajrin Lubis
-Dwi Tiara Puspa - D4 Teknologi Rekayasa Komputer
-
-GitHub: dwitiara22
-LinkedIn: dwitiarapuspa
+    Dwi Tiara Puspa - D4 Teknologi Rekayasa Komputer
+    Muhammad Fajrin Lubis
+    
+    GitHub: dwitiara22
+    LinkedIn: dwitiarapuspa
 
 📄 License
-
-This project is developed for portfolio and learning purposes.
+    This project is developed for portfolio and learning purposes.
