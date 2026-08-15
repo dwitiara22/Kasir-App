@@ -261,13 +261,13 @@ Versi PHP, Laravel, dan dependency lainnya mengikuti konfigurasi pada project.
 
 🚀 Installation
 1. Clone Repository
-git clone https://github.com/dwitiara22/NAMA-REPOSITORY.git
+    git clone https://github.com/dwitiara22/NAMA-REPOSITORY.git
 
-Masuk ke direktori project:
+    Masuk ke direktori project:
 
-cd NAMA-REPOSITORY
+    cd NAMA-REPOSITORY
 
-Ganti NAMA-REPOSITORY dengan nama repository GitHub KOPMART kamu.
+    Ganti NAMA-REPOSITORY dengan nama repository GitHub KOPMART kamu.
 
 2. Install Dependency PHP
     composer install
@@ -339,7 +339,7 @@ Ganti NAMA-REPOSITORY dengan nama repository GitHub KOPMART kamu.
 👩‍💻 Developer
     Dwi Tiara Puspa - D4 Teknologi Rekayasa Komputer
     Muhammad Fajrin Lubis
-    
+
     GitHub: dwitiara22
     LinkedIn: dwitiarapuspa
 
