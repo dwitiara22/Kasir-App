@@ -20,44 +20,13 @@ Manajemen User
 Laporan Rekap
 🖥️ Preview
 Login
-
-
-
-
 Dashboard
-
-
-
-
-Kasir / POS
-
-
-
-
+Kasir / PO
 Riwayat Penjualan
-
-
-
-
 Inventaris Produk
-
-
-
-
 Data Anggota
-
-
-
-
 Manajemen User
-
-
-
-
 Laporan Rekap
-
-
-
 
 ✨ Fitur Utama
 1. Dashboard
