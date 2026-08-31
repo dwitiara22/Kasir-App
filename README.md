@@ -21,7 +21,7 @@ Laporan Rekap
 🖥️ Preview
 Login
 Dashboard
-Kasir / PO
+Kasir / POS
 Riwayat Penjualan
 Inventaris Produk
 Data Anggota
@@ -30,9 +30,8 @@ Laporan Rekap
 
 ✨ Fitur Utama
 1. Dashboard
-
+![Dashboard](docs\screenshots\dashboard.png)
 Dashboard menyediakan ringkasan kondisi operasional koperasi, meliputi:
-
 Omzet harian
 Modal terjual
 Laba bersih
@@ -42,12 +41,13 @@ Tren penjualan bulanan
 Perbandingan omzet tahunan
 Aktivitas transaksi terbaru
 Monitoring piutang terbesar
-2. Kasir / Point of Sale (POS)
 
+
+2. Kasir / Point of Sale (POS)
+![Kasir / POS](docs\screenshots\kasir-pos.png)
 Modul kasir digunakan untuk menangani proses transaksi penjualan.
 
 Fitur yang tersedia:
-
 Pencarian produk
 Daftar belanja
 Pemilihan anggota/pelanggan
@@ -56,24 +56,26 @@ Input pembayaran
 Perhitungan uang kembalian
 Pemilihan metode pembayaran
 Proses transaksi
-3. Transaksi Baru
 
+
+3. Transaksi Baru
+![Transaksi Baru](docs\screenshots\transaksi-baru.png)
 Modul transaksi digunakan untuk mencatat transaksi penjualan baru secara langsung.
 
 Proses transaksi meliputi:
-
 Memilih produk
 Menentukan jumlah pembelian
 Memilih anggota/pelanggan
 Menentukan metode pembayaran
 Menghitung total transaksi
 Memproses transaksi
-4. Riwayat Penjualan
 
+
+4. Riwayat Penjualan
+![Riwayat Penjualan](docs\screenshots\riwayat-penjualan.png)
 Modul riwayat penjualan digunakan untuk melihat transaksi yang telah dilakukan.
 
 Fitur:
-
 Pencarian transaksi
 Filter berdasarkan tanggal
 Informasi pelanggan
@@ -81,24 +83,26 @@ Informasi kasir
 Metode pembayaran
 Total transaksi
 Detail transaksi
-5. Data Anggota
 
+
+5. Data Anggota
+![Data Anggota](docs\screenshots\data-anggota.png)
 Modul data anggota digunakan untuk mengelola data anggota koperasi.
 
 Fitur:
-
 Menambahkan anggota
 Mengubah data anggota
 Menghapus anggota
 Pencarian anggota
 Melihat informasi anggota
 Monitoring saldo/kasbon anggota
-6. Inventaris Produk
 
+
+6. Inventaris Produk
+![Inventaris Produk](docs\screenshots\inventaris-produk.png)
 Modul inventaris digunakan untuk mengelola barang yang tersedia di koperasi.
 
 Fitur:
-
 Menambahkan produk
 Mengubah produk
 Menghapus produk
@@ -109,44 +113,48 @@ Perhitungan subtotal modal
 Informasi nilai inventaris
 Import data
 Export data
-7. Kategori Produk
 
+
+7. Kategori Produk
+![Kategori Produk](docs\screenshots\kategori-produk.png)
 Kategori produk digunakan untuk mengelompokkan barang berdasarkan jenisnya.
 
 Fitur:
-
 Menambahkan kategori
 Mengubah kategori
 Menghapus kategori
 Menampilkan daftar kategori
-8. Laporan Kasbon
 
+
+8. Laporan Kasbon
+![Laporan Kasbon](docs\screenshots\laporan-kasbon.png)
 Modul laporan kasbon digunakan untuk membantu monitoring piutang anggota.
 
 Informasi yang ditampilkan meliputi:
-
 Data anggota
 Total transaksi kasbon
 Total pembayaran
 Sisa tagihan
 Status pembayaran
-9. Manajemen User
 
+
+9. Manajemen User
+![Manajemen User](docs\screenshots\manajemen-user.png)
 Modul manajemen user digunakan untuk mengelola pengguna yang memiliki akses terhadap sistem.
 
 Fitur:
-
 Menambahkan user
 Mengubah data user
 Menghapus user
 Mengelola informasi pengguna
 Pengaturan akses pengguna
-10. Laporan Rekap
 
+
+10. Laporan Rekap
+![Laporan Rekap](docs\screenshots\laporan-rekap.png)
 Modul laporan digunakan untuk membantu pengelola melihat rekap aktivitas koperasi berdasarkan periode tertentu.
 
 Informasi laporan dapat mencakup:
-
 Total transaksi
 Total penjualan
 Total modal
@@ -164,7 +172,9 @@ Tailwind CSS	Styling dan layout antarmuka
 Alpine.js	Interaksi frontend
 Vite	Asset bundling dan development
 Git	Version control
-🏗️ Struktur Modul
+## 🏗️ Struktur Modul
+
+```text
 KOPMART System
 │
 ├── Dashboard
@@ -184,10 +194,12 @@ KOPMART System
 └── Pengaturan Sistem
     ├── Manajemen User
     └── Laporan Rekap
-📁 Struktur Project
+
+## 📁 Struktur Project
 
 Project menggunakan struktur standar Laravel:
 
+```text
 KOPMART/
 ├── app/
 │   ├── Http/
@@ -216,8 +228,8 @@ KOPMART/
 ├── package.json
 ├── vite.config.js
 └── README.md
-⚙️ Requirements
 
+⚙️ Requirements
 Sebelum menjalankan project, pastikan environment sudah memiliki:
 
 PHP
@@ -306,8 +318,8 @@ Versi PHP, Laravel, dan dependency lainnya mengikuti konfigurasi pada project.
     Project ini merupakan aplikasi manajemen koperasi berbasis web yang mencakup modul transaksi, inventaris, anggota, kasbon, manajemen pengguna, dashboard, dan laporan.
 
 👩‍💻 Developer
-    Dwi Tiara Puspa - D4 Teknologi Rekayasa Komputer
-    Muhammad Fajrin Lubis
+    1. Dwi Tiara Puspa 
+    2. Muhammad Fajrin Lubis
 
     GitHub: dwitiara22
     LinkedIn: dwitiarapuspa
