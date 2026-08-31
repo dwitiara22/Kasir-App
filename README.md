@@ -30,7 +30,7 @@ Laporan Rekap
 
 ✨ Fitur Utama
 1. Dashboard
-![Dashboard](docs\screenshots\dashboard.png)
+![Dashboard](docs/screenshots/dashboard.png)
 Dashboard menyediakan ringkasan kondisi operasional koperasi, meliputi:
 Omzet harian
 Modal terjual
@@ -44,7 +44,7 @@ Monitoring piutang terbesar
 
 
 2. Kasir / Point of Sale (POS)
-![Kasir / POS](docs\screenshots\kasir-pos.png)
+![Kasir / POS](docs/screenshots/kasir-pos.png)
 Modul kasir digunakan untuk menangani proses transaksi penjualan.
 
 Fitur yang tersedia:
@@ -59,7 +59,7 @@ Proses transaksi
 
 
 3. Transaksi Baru
-![Transaksi Baru](docs\screenshots\transaksi-baru.png)
+![Transaksi Baru](docs/screenshots/transaksi-baru.png)
 Modul transaksi digunakan untuk mencatat transaksi penjualan baru secara langsung.
 
 Proses transaksi meliputi:
@@ -72,7 +72,7 @@ Memproses transaksi
 
 
 4. Riwayat Penjualan
-![Riwayat Penjualan](docs\screenshots\riwayat-penjualan.png)
+![Riwayat Penjualan](docs/screenshots/riwayat-penjualan.png)
 Modul riwayat penjualan digunakan untuk melihat transaksi yang telah dilakukan.
 
 Fitur:
@@ -86,7 +86,7 @@ Detail transaksi
 
 
 5. Data Anggota
-![Data Anggota](docs\screenshots\data-anggota.png)
+![Data Anggota](docs/screenshots/data-anggota.png)
 Modul data anggota digunakan untuk mengelola data anggota koperasi.
 
 Fitur:
@@ -99,7 +99,7 @@ Monitoring saldo/kasbon anggota
 
 
 6. Inventaris Produk
-![Inventaris Produk](docs\screenshots\inventaris-produk.png)
+![Inventaris Produk](docs/screenshots/inventaris-produk.png)
 Modul inventaris digunakan untuk mengelola barang yang tersedia di koperasi.
 
 Fitur:
@@ -116,7 +116,7 @@ Export data
 
 
 7. Kategori Produk
-![Kategori Produk](docs\screenshots\kategori-produk.png)
+![Kategori Produk](docs/screenshots/kategori-produk.png)
 Kategori produk digunakan untuk mengelompokkan barang berdasarkan jenisnya.
 
 Fitur:
@@ -127,7 +127,7 @@ Menampilkan daftar kategori
 
 
 8. Laporan Kasbon
-![Laporan Kasbon](docs\screenshots\laporan-kasbon.png)
+![Laporan Kasbon](docs/screenshots/laporan-kasbon.png)
 Modul laporan kasbon digunakan untuk membantu monitoring piutang anggota.
 
 Informasi yang ditampilkan meliputi:
@@ -139,7 +139,7 @@ Status pembayaran
 
 
 9. Manajemen User
-![Manajemen User](docs\screenshots\manajemen-user.png)
+![Manajemen User](docs/screenshots/manajemen-user.png)
 Modul manajemen user digunakan untuk mengelola pengguna yang memiliki akses terhadap sistem.
 
 Fitur:
@@ -151,7 +151,7 @@ Pengaturan akses pengguna
 
 
 10. Laporan Rekap
-![Laporan Rekap](docs\screenshots\laporan-rekap.png)
+![Laporan Rekap](docs/screenshots/laporan-rekap.png)
 Modul laporan digunakan untuk membantu pengelola melihat rekap aktivitas koperasi berdasarkan periode tertentu.
 
 Informasi laporan dapat mencakup:
@@ -161,6 +161,8 @@ Total modal
 Total laba
 Total kasbon
 Rekap transaksi berdasarkan periode
+
+
 🛠️ Teknologi yang Digunakan
 Teknologi	Penggunaan
 PHP	Bahasa pemrograman backend
